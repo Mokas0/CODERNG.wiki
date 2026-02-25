@@ -1,0 +1,3 @@
+Welcome to the Nico's RNG wiki!
+
+There is a lot to discover in this world...
